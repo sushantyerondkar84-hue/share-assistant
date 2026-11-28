@@ -1,0 +1,11 @@
+streamlit==1.67.0
+yfinance==1.8.0
+plotly==7.2.0
+feedparser==6.0.14
+pandas==3.1.1
+numpy==2.5.3
+smartapi-python==1.5.5
+pyotp==2.12.1
+logzero==1.7.0
+websocket-client==1.9.2
+segno==1.6.6

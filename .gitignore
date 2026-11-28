@@ -1,0 +1,13 @@
+# गुप्त माहिती – कधीही upload करू नका
+angel_config.toml
+angel_config_DUMMY.toml
+app_password.json
+positions.json
+cloud_secrets_PASTE.toml
+.streamlit/secrets.toml
+# इतर
+tunnel_url.txt
+angel_scrips_nse.json
+tools/
+logs/
+__pycache__/
